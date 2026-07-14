@@ -1,0 +1,57 @@
+.pageContent {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: -40px;
+}
+
+.title {
+  margin-bottom: 60px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.cardsContainer {
+  width: 780px;
+  margin: 0 auto;
+}
+
+.classCard {
+  width: 240px;
+  height: 95px;
+  background: var(--color-grey) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: var(--shadow-card) !important;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  :global(.ant-card-body) {
+    height: 100%;
+    padding: 0;
+    background: var(--color-grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &:hover {
+    box-shadow: var(--shadow-card-hover) !important;
+    transform: translateY(-2px);
+    transition: all 0.2s ease-in-out;
+  }
+}
+
+.classNumber {
+  font-size: 44px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.classSuffix {
+  font-size: 20px;
+  vertical-align: super;
+  margin-left: 2px;
+}
